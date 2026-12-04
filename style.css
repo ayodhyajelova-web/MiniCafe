@@ -36,7 +36,7 @@ button{
 .container {
   /*relative to the first parent element*/
   position: relative;
-  max-width: 1440px:
+  max-width: 1440px;
   /*center align HTML elements*/
   margin: auto;
   background: #ffffff;
@@ -65,7 +65,7 @@ button{
 .navbar-wrapper {
   /*laying elements in row*/
   display: flex;
-  justify-contex: space-around;
+  justify-content: space-around;
 }
 
 .navbar-nav {
@@ -90,7 +90,7 @@ button{
   transition: 0.25s ease;
 }
 
-.nav-link: hover {
+.nav-link:hover {
   /*Change color when mouse hovver*/
   color: #f7c532;
 }
