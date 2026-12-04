@@ -82,3 +82,15 @@ display:block;
   gap: 30px;
   
 }
+
+.nav-link{
+  color: #000;
+  font-size: 22px;
+  /* effect with a slow start*/
+  transition: 0.25s ease;
+}
+
+.nav-link: hover {
+  /*Change color when mouse hovver*/
+  color: #f7c532;
+}
