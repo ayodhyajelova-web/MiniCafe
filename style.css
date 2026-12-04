@@ -43,3 +43,42 @@ display:block;
   /* if overflow hidden from view*/
   overflow: hidden;
 }
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  /*moving the element along the X-axis*/
+  width: 100%;
+  padding: 20px 30px 10px 10px;
+  background: hsla(0, 0%, 100%, 0.99);
+  /*add background effects*/
+  border-bottom: 1px solid hsla(0, 0, 0%, 0.05);
+  box-shadow: 0 0 10px hsla(0,0%,0%, 0.05);
+  /*apply shadow*/
+  z-index: 5;
+  /*placed in front*/
+  
+}
+
+.navbar-wrapper {
+  /*laying elements in row*/
+  display: flex;
+  justify-contex: space-around;
+}
+
+.navbar-nav {
+  position: static;
+  /*make transparent*/
+  opacity: 1;
+  width: auto;
+  height: auto;
+  padding: 0;
+  /*laying elements in row*/
+  display: flex;
+  flex-direction: row;
+  align-items: left;
+  gap: 30px;
+  
+}
