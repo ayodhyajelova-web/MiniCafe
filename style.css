@@ -114,3 +114,17 @@ button{
   letter-spacing: 2px;
   margin-bottom:30px;
 }
+
+.home-left p{
+  font-size: 20px;
+  display: inline-block;
+  padding: 3px;
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+}
+
+.home-right{
+  positon: relative;
+  aspect-ratio: 10/11;
+  padding-top:20%;
+}
