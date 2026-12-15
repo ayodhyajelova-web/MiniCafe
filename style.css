@@ -115,7 +115,7 @@ button{
   margin-bottom:30px;
 }
 
-.home-left p{
+.home-left p {
   font-size: 20px;
   display: inline-block;
   padding: 3px;
@@ -123,8 +123,28 @@ button{
   margin-bottom: 10px;
 }
 
-.home-right{
+.home-right {
   positon: relative;
   aspect-ratio: 10/11;
   padding-top:20%;
+}
+
+.food-img {
+  position: absolute;
+  width: 60%;
+}
+
+.food-1 {
+  top: 25%;
+  left: -4%;
+}
+
+.food-2 {
+  top: 12%;
+  left: -4%;
+}
+
+.food-3 {
+  top: 40%;
+  left: -5%;
 }
