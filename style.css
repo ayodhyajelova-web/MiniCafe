@@ -132,6 +132,8 @@ button{
 .food-img {
   position: absolute;
   width: 30%;
+  object-fit: cover;
+  aspect-ratio: 1/1;
 }
 
 .food-1 {
