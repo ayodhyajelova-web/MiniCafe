@@ -78,7 +78,7 @@ button{
   /*laying elements in row*/
   display: flex;
   flex-direction: row;
-  align-items: right;
+  align-items: center ;
   gap: 30px;
   
 }
