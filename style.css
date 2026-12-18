@@ -99,10 +99,11 @@ button{
   /*Grid layout - row and column*/
   display: flex;
   /* Divide into 2 column*/
-  justify-content: space-between;
+  flex-direction: row;
+  justify-content: space-between; 
   align-items: center;
-  gap: 30px;
-  padding: 200px 50px 50px 50px;
+  gap: 40px;
+  padding: 210px 60px 60px 60px;
 }
 
 .home-left {
@@ -126,15 +127,16 @@ button{
   line-height: 1.1;
   margin: 0;
 }
+
 .home-right {
   positon: relative; flex: 1;
-  width: 400px;
-  height: 400px;
+  width: 450px;
+  height: 450px;
 }
 
 .food-img {
   position: absolute;
-  width: 210px; /*sesuaikan ukuran agar proporsional di dalam kolom kanan*/ height: 210px;
+  width: 200px; /*sesuaikan ukuran agar proporsional di dalam kolom kanan*/ height: 200px;
   border-radius: 50%; /*Opsional: membuat foto persergi menjadi bulat seperti piring*/
   object-fit: cover;
   aspect-ratio: 1/1; /*Menjaga rasio tetap bulat sempurna*/
@@ -142,20 +144,20 @@ button{
 
 /*posisi masing-masing gambar di dalam .home-right*/
 .food-1 {
-  top: 110px;
+  top: 120px;
   left: 20px;
   z-index: 2;
 }
 
 .food-2 {
-  top: 0px;
-  right: 100px;
+  top: 10px;
+  right: 20px;
   z-index: 1;
 }
 
 .food-3 {
-  bottom: 0px;
-  right: 30px;
+  bottom: 10px;
+  right: 20px;
   z-index: 3;
 }
 
