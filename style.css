@@ -129,7 +129,7 @@ button{
 }
 
 .home-right {
-  positon: relative; flex: 1;
+  position: relative; flex: 1;
   width: 450px;
   height: 450px;
 }
