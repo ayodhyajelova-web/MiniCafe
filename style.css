@@ -145,12 +145,12 @@ button{
 /*posisi masing-masing gambar di dalam .home-right*/
 .food-1 {
   top: 120px;
-  left: 170px;
+  left: 80px;
   z-index: 2;
 }
 
 .food-2 {
-  top: 10px;
+  top: 7px;
   right: 20px;
   z-index: 1;
 }
