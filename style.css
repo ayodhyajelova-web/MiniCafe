@@ -136,7 +136,7 @@ button{
 
 .food-img {
   position: absolute;
-  width: 200px; /*sesuaikan ukuran agar proporsional di dalam kolom kanan*/ height: 200px;
+  width: 300px; /*sesuaikan ukuran agar proporsional di dalam kolom kanan*/ height: 300px;
   border-radius: 50%; /*Opsional: membuat foto persergi menjadi bulat seperti piring*/
   object-fit: cover;
   aspect-ratio: 1/1; /*Menjaga rasio tetap bulat sempurna*/
