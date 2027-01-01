@@ -207,3 +207,12 @@ button{
   color: #725483;
   margin: 0;
 }
+
+.card-heading {
+  color: #006064;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+  display: inline;
+}
