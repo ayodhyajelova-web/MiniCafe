@@ -191,3 +191,11 @@ button{
   margin-bottom: 30px;
   line-height: 2;
 }
+
+.services {
+  padding: 110px;
+  display: grid;
+  /*rows and columns*/
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
