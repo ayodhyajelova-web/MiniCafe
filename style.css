@@ -199,3 +199,11 @@ button{
   grid-template-columns: 1fr 1fr;
   gap: 30px;
 }
+
+.card-number {
+  font-size: 48px;
+  font-size: 48px;
+  font-family: "Monoton", cursive;
+  color: #725483;
+  margin: 0;
+}
